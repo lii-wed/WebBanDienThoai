@@ -1,4 +1,4 @@
-# Nhom12_WebBanDienThoai_TDP
+# WebBanDienThoai_TDP
 # 📱 PhoneZone – Website bán điện thoại
 
 ## 1. Giới thiệu dự án
